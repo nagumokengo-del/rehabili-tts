@@ -7,7 +7,7 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "msedge-tts": "^2.0.8"
+    "msedge-tts": "latest"
   },
   "author": "リハビリ企画合同会社",
   "license": "UNLICENSED"
